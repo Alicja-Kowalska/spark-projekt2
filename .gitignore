@@ -1,0 +1,36 @@
+# JupyterLab checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Dane źródłowe i testowe (nie wrzucamy dużych zbiorów danych na GitHub)
+data/
+sample_data/
+datasource1/
+datasource4/
+*.csv
+*.json
+*.parquet
+*.zip
+
+# Spark / Hive lokalne artefakty
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Klucze SSH (np. z Google Cloud Platform) i pliki środowiskowe
+google_compute_engine*
+*.pem
+*.key
+.env
+
+# Pliki systemowe i IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
